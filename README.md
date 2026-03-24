@@ -1,6 +1,7 @@
 # Darkspace
-
-Dark theme for Carleton University’s Brightspace.
+Dark theme for Carleton University’s Brightspace.<br>
+## ⚠️ABANDONED⚠️
+Not being maintained at the moment.
 
 [View on Userstyles.world](https://userstyles.world/style/25457)
 
